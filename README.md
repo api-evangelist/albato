@@ -121,11 +121,12 @@ Data models expressed in JSON Structure.
 - [Albato Albato Embedded Template Structure](https://apis.io/json-structure/albato/albato-albato-embedded-template-structure/)
 - [Albato Albato Embedded User Structure](https://apis.io/json-structure/albato/albato-albato-embedded-user-structure/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Albato Albato Context](https://apis.io/jsonld/albato/albato-albato-context/)
+- [Albato Context](https://apis.io/jsonld/albato/albato-context/)
 
 #### Vocabulary (1)
 
@@ -162,17 +163,24 @@ Postman and Open Collection request collections.
 - [Albato Automations Templates API](https://apis.io/collections/albato/postman-albato-templates-api/)
 - [Albato Automations Users API](https://apis.io/collections/albato/postman-albato-users-api/)
 
-#### Overlays (1)
+#### Overlays (7)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Albato Automations Api Phrasing Overlay](https://apis.io/overlays/albato/albato-automations-api-phrasing-overlay/)
 - [Albato Automations Overlay](https://apis.io/overlays/albato/albato-automations-overlay/)
+- [Albato Connectors Api Phrasing Overlay](https://apis.io/overlays/albato/albato-connectors-api-phrasing-overlay/)
+- [Albato Executions Api Phrasing Overlay](https://apis.io/overlays/albato/albato-executions-api-phrasing-overlay/)
+- [Albato Teams Api Phrasing Overlay](https://apis.io/overlays/albato/albato-teams-api-phrasing-overlay/)
+- [Albato Templates Api Phrasing Overlay](https://apis.io/overlays/albato/albato-templates-api-phrasing-overlay/)
+- [Albato Users Api Phrasing Overlay](https://apis.io/overlays/albato/albato-users-api-phrasing-overlay/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Albato — jsonschema rules](https://apis.io/rules/albato/albato-jsonschema-spectral-rules/)
+- [Albato API Rules](https://apis.io/rules/albato/albato-rules/)
 - [Albato API Rules](https://apis.io/rules/albato/albato-spectral-rules/)
 
 #### Security (3)
@@ -183,11 +191,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Albato Domain Security](https://apis.io/security/albato/albato-domain-security/)
 - [Albato Trust Center](https://apis.io/security/albato/albato-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Albato Plans Pricing](https://apis.io/plans/albato/albato-plans-pricing/)
+- [Albato Price Estimates](https://apis.io/plans/albato/albato-price-estimates/)
 
 #### Rate limits (1)
 
@@ -208,9 +217,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://albato.com)
 - [Documentation](https://wiki.albato.com/en)
 - [Getting started](https://albato.com/embedded)
+- [API reference](https://docs.albato.com/reference)
 - [Pricing](https://albato.com/pricing)
+- [Sign up](https://albato.com/app/user/signup)
+- [Support](https://help.albato.com/en/)
 - [Blog](https://albato.com/blog/all)
+- [Security](https://albato.com/security)
+- [Compliance](https://albato.com/security)
 - [Privacy policy](https://albato.com/privacy)
+- [Status](https://status.albato.com/)
 
 ## API Evangelist rating
 
